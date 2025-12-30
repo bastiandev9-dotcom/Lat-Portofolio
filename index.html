@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+    <title>Home</title>
+</head>
+<body class="body_index">
+    <header>
+        <a href="#" class="logo">BASTIAN-dev</a>
+        <ul>
+            <li><a href="index.html" class="aktif_home">Home</a></li>
+            <li><a href="karya.html">Karya</a></li>
+            <li><a href="ketrampilan.html">Keterampilan</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+    </header>
+    <section>
+        <img src="images/stars.png" id="stars">
+        <img src="images/moon.png" id="moon">
+        <img src="images/mountains_behind.png" id="mountains_behind">
+        <h2 id="text">Fullstack Developer</h2>
+        <a href="#sec" id="tombol">Explore</a>
+        <img src="images/mountains_front.png" id="mountains_front">
+    </section>
+    
+   <div class="sec" id="sec">
+    <h2>Fullstack Developer</h2>
+    <div class="profil">
+        <img src="images/profil1.jpg" id="foto">
+
+        <div class="box1">
+            <div class="efek_text">
+                <span style="--i:1;">H</span>
+                <span style="--i:2;">e</span>
+                <span style="--i:3;">l</span>
+                <span style="--i:4;">l</span>
+                <span style="--i:5;">o</span>
+                <span style="--i:6;">&nbsp;</span>
+                <span style="--i:7;">I</span>
+                <span style="--i:8;">'</span>
+                <span style="--i:9;">m</span>
+                <span style="--i:10;">&nbsp;</span>
+                <span style="--i:11;">O</span>
+                <span style="--i:12;">g</span>
+                <span style="--i:13;">i</span>
+                <span style="--i:14;">&nbsp;</span>
+                <span style="--i:15;">B</span>
+                <span style="--i:16;">a</span>
+                <span style="--i:17;">s</span>
+                <span style="--i:18;">t</span>
+                <span style="--i:19;">i</span>
+                <span style="--i:20;">a</span>
+                <span style="--i:21;">n</span>
+                <span style="--i:21;">&#128513;</span>
+            </div>
+            <p class="deskripsi">
+                Saya adalah seorang Fullstack Developer yang bersemangat dalam membangun aplikasi end-to-end mulai dari backend yang kokoh hingga frontend yang responsif. Saya tidak hanya fokus pada logika bisnis dan API, tapi juga peduli dengan pengalaman pengguna, desain antarmuka, dan integrasi sistem yang mulus.saya siap mewujudkan ide menjadi aplikasi nyata dari server sampai layar.
+            </p>
+        </div>
+        <div class="box2">
+            <p class="deskripsi_2">Perjalanan karir saya bergerak dari backend menuju fullstack, karena saya percaya bahwa aplikasi modern butuh fondasi kuat DAN tampilan yang menarik. Saya ingin menjadi developer yang bisa merancang arsitektur sistem sekaligus mengimplementasikan UI/UX yang intuitif. Dari membuat sistem dibalik layar hingga tampilan didepan layar</p>
+        </div>
+    </div>
+</div>
+    <script>
+        let stars = document.getElementById('stars');
+        let moon = document.getElementById('moon');
+        let mountains_behind = document.getElementById('mountains_behind');
+        let text = document.getElementById('text');
+        let btn = document.getElementById('btn');
+        let mountains_front = document.getElementById('mountains_front');
+        let header = document.querySelector('header');
+        window.addEventListener('scroll', function(){
+            let value = window.scrollY;
+            stars.style.left = value * 0.25 + 'px';
+            moon.style.top = value * 1.05 + 'px';
+            mountains_behind.style.top = value * 0.5 + 'px';
+            mountains_front.style.top = value * 0 + 'px';
+            text.style.marginRight = value * 4 + 'px';
+            text.style.marginTop = value * 1.5 + 'px';
+            btn.style.marginTop = value * 1.5 + 'px';   
+            header.style.top = value * 0.5 + 'px';
+        })
+    </script>
+</body>
+</html>
